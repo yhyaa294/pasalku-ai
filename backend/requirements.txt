@@ -71,7 +71,7 @@ typer==0.19.2
 typing-inspection==0.4.1
 typing_extensions==4.15.0
 tzdata==2025.2
-urllib3==2.5.0
+urllib3==2.6.0
 uvicorn==0.27.1
 watchfiles==1.1.0
 sentry-sdk==2.19.2
